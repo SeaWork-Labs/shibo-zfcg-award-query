@@ -1,0 +1,18 @@
+{
+  "examples_zh": [
+    "最近一个月武汉有哪些政府采购项目公布了中标结果？",
+    "某个供应商今年在政府采购里中了哪些标，金额多少？",
+    "最近有哪些中标候选人公示，还没定标的？",
+    "某市城管局去年的政府采购中标结果都有哪些？",
+    "这条政府采购中标公告的预算金额和中标金额差多少？",
+    "同一个项目的中标结果后来又变更了吗？"
+  ],
+  "examples_en": [
+    "Which government procurement projects announced award results in Wuhan in the last month?",
+    "What government procurement awards has a certain supplier won this year, and for how much?",
+    "Which award candidate notices are still in the publicity period and not yet decided?",
+    "What government procurement award results has a certain urban management bureau published last year?",
+    "How much is the gap between the budget and the award amount in this procurement award notice?",
+    "Was the award result of this project changed later on?"
+  ]
+}

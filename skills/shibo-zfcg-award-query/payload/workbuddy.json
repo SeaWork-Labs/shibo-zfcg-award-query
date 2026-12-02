@@ -1,0 +1,6 @@
+{
+  "display_name": "政府采购中标查询助手",
+  "display_name_en": "Government Procurement Award Result Search",
+  "description_zh": "查询全国政府采购的中标（成交）结果：只取结果类公告——成交结果、候选人公示与结果变更，按中标供应商名称、中标金额区间、地区与时间窗检索，输出中标方、中标金额、预算金额与中标价的差额、标段划分与同标段竞标企业数量，汇总为可直接使用的中标结果台账，并附公告正文、附件与原发布网页。",
+  "description_en": "Searches nationwide Chinese government procurement award results: locks onto result-class notices only — award results, award candidate notices and result changes — filtered by winning supplier name, award amount range, region and date window. Returns the winning bidder, the award amount, the gap between budget and award price, the lot breakdown and the number of competing bidders per lot, compiled into an award result ledger together with the notice body, attachments and the original source page."
+}
